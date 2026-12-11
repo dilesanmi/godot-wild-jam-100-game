@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://ctmk3mimxlpdl"]
+
+[ext_resource type="Script" uid="uid://nijyikh7d43v" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="Script" uid="uid://bkwlopi4qn32o" path="res://addons/maaacks_menus_template/base/nodes/labels/config_name_label.gd" id="2_wu84c"]
+[ext_resource type="Script" uid="uid://1nf36h0gms3q" path="res://addons/maaacks_menus_template/base/nodes/utilities/capture_focus.gd" id="3_8ln24"]
+[ext_resource type="PackedScene" uid="uid://cwt4p3bufkke5" path="res://addons/maaacks_menus_template/base/nodes/windows/confirmation_popup_window_panel.tscn" id="4_rtw2f"]
+
+[node name="main_menu" type="Control" unique_id=147405150]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l6cm7")
+
+[node name="BackgroundTextureRect" type="TextureRect" parent="." unique_id=360926373]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MenuContainer" type="MarginContainer" parent="BackgroundTextureRect" unique_id=841282585]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleMargin" type="MarginContainer" parent="BackgroundTextureRect/MenuContainer" unique_id=391560958]
+layout_mode = 2
+theme_override_constants/margin_top = 24
+
+[node name="TitleContainer" type="Control" parent="BackgroundTextureRect/MenuContainer/TitleMargin" unique_id=1660432309]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="TitleLabel" type="Label" parent="BackgroundTextureRect/MenuContainer/TitleMargin/TitleContainer" unique_id=1345615673]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 67.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 48
+text = "GWJ100
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("2_wu84c")
+
+[node name="SubTitleMargin" type="MarginContainer" parent="BackgroundTextureRect/MenuContainer" unique_id=2036036006]
+layout_mode = 2
+theme_override_constants/margin_top = 92
+
+[node name="SubTitleContainer" type="Control" parent="BackgroundTextureRect/MenuContainer/SubTitleMargin" unique_id=147883449]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="SubTitleLabel" type="Label" parent="BackgroundTextureRect/MenuContainer/SubTitleMargin/SubTitleContainer" unique_id=345879364]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 34.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 24
+text = "Subtitle"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MenuButtonsMargin" type="MarginContainer" parent="BackgroundTextureRect/MenuContainer" unique_id=1723715348]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_top = 136
+theme_override_constants/margin_bottom = 8
+
+[node name="MenuButtonsContainer" type="Control" parent="BackgroundTextureRect/MenuContainer/MenuButtonsMargin" unique_id=1950689620]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="MenuButtonsBoxContainer" type="BoxContainer" parent="BackgroundTextureRect/MenuContainer/MenuButtonsMargin/MenuButtonsContainer" unique_id=1478066027]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -64.0
+offset_top = -104.0
+offset_right = 64.0
+offset_bottom = 104.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 16
+alignment = 1
+vertical = true
+script = ExtResource("3_8ln24")
+
+[node name="NewGameButton" type="Button" parent="BackgroundTextureRect/MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" unique_id=1849445656]
+unique_name_in_owner = true
+layout_mode = 2
+text = "New Game"
+
+[node name="OptionsButton" type="Button" parent="BackgroundTextureRect/MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" unique_id=824280490]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Options"
+
+[node name="CreditsButton" type="Button" parent="BackgroundTextureRect/MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" unique_id=947119492]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Credits"
+
+[node name="ExitButton" type="Button" parent="BackgroundTextureRect/MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" unique_id=409142136]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Exit"
+
+[node name="ExitConfirmation" parent="BackgroundTextureRect/MenuContainer" unique_id=1482267070 instance=ExtResource("4_rtw2f")]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(300, 160)
+layout_mode = 2
+ui_cancel_closes = false
+title = "Exit Game?"
+text = "Really exit the game?"
