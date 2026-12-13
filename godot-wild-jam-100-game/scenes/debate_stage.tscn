@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://opwl74lykl6m" path="res://scripts/word_bank.gd" id="1_mi44j"]
 [ext_resource type="Script" uid="uid://di1rne8irvr3y" path="res://scripts/text_blank_effect.gd" id="2_1bud2"]
 [ext_resource type="Script" uid="uid://c2ormsittqhmr" path="res://scripts/gap_paragraph.gd" id="2_b03hs"]
-[ext_resource type="PackedScene" uid="uid://b2lsrqoklpd3c" path="res://scenes/word_bank_label.tscn" id="4_i4vfd"]
 
 [sub_resource type="RichTextEffect" id="RichTextEffect_b03hs"]
 script = ExtResource("2_1bud2")
@@ -35,18 +34,16 @@ offset_right = 1045.0
 offset_bottom = 594.0
 script = ExtResource("1_mi44j")
 
-[node name="WordBankLabel" parent="WordBank" unique_id=842888026 instance=ExtResource("4_i4vfd")]
-layout_mode = 2
-
 [node name="GapParagraphMargin" type="MarginContainer" parent="." unique_id=538182470]
 offset_left = 259.0
 offset_top = 161.0
 offset_right = 1027.0
-offset_bottom = 462.0
+offset_bottom = 404.0
 
 [node name="GapParagraph" type="RichTextLabel" parent="GapParagraphMargin" unique_id=1867023191]
 layout_mode = 2
+theme_override_font_sizes/normal_font_size = 24
 bbcode_enabled = true
-text = "Overthrow thy king is a [img]res://style/blank_box_texture.tres[/img][blank]silly[/blank] game."
+text = "Overthrow thy king is a [blank ?=silly][img]res://style/blank_box_texture.tres[/img][/blank] game."
 custom_effects = [SubResource("RichTextEffect_b03hs")]
 script = ExtResource("2_b03hs")

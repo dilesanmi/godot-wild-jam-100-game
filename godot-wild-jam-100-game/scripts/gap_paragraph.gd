@@ -27,7 +27,7 @@ func _draw() -> void:
 			label_position += (blank_data.rect.size - blank_data.text_buffer.get_size()) / 2.0
 			
 			blank_data.text_buffer.draw(get_canvas_item(), label_position, blank_color)
-
+			
 
 func _gui_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:
@@ -72,11 +72,17 @@ func _handle_new_blank(from_index: int, to_index: int, blank_text: String, at_po
 func _can_drop_data(at_position: Vector2, data: Variant) -> bool:
 	# Find out if we're hovering over one of the blanks.
 	if data is not WordBank.WordBankDragData:
+		print("WRONG DATA TYPE")
 		return false
 	
 	for blank_data in _blanks:
+		print("Blank rect: ", blank_data.rect)
+		print("Mouse position: ", at_position)
+
 		if blank_data.rect.has_point(at_position):
+			print("VALID BLANK FOUND")
 			return true
+	print("NO BLANK FOUND")
 	
 	return false
 
@@ -86,6 +92,7 @@ func _drop_data(at_position: Vector2, data: Variant) -> void:
 	# You can cache the results in _can_drop_data() to process this slightly faster.
 	
 	if data is not WordBank.WordBankDragData:
+		print("NOPEE")
 		return
 	
 	for blank_data in _blanks:
@@ -129,15 +136,17 @@ func _process_blanks() -> void:
 
 #Assign the word placed into the blank
 func _handle_blank_assigned(blank_data: WordBlank, text_value: String) -> void:
-	blank_data.set_assigned_text(text_value)
+	blank_data.set_assigned_text(text_value, get_theme_font("normal_font"),
+	get_theme_font_size("normal_font_size"))
 	prints("assigned", blank_data)
 
 #Remove word from the blank
 func _handle_blank_clicked(blank_data: WordBlank) -> void:
-	blank_data.set_assigned_text("")
+	blank_data.set_assigned_text("", get_theme_font("normal_font"),
+		get_theme_font_size("normal_font_size"))
 	prints("clicked", blank_data)
 
-func _validate_results() -> void:
+func _verify_results() -> void:
 	var total_count := _blanks.size()
 	var valid_count := 0
 	
@@ -167,10 +176,17 @@ class WordBlank:
 	
 	
 	func is_assigned_valid() -> bool:
-		return _assigned_text in allowed_text
+		return _assigned_text==allowed_text[0]
+
+
+	func is_assigned_acceptable()-> bool:
+		return  !_assigned_text!=allowed_text[0] && _assigned_text in allowed_text
 	
-	func set_assigned_text(value: String) -> void:
+	func set_assigned_text(value: String, font:Font, font_size: int) -> void:
 		if _assigned_text == value:
 			return
 		
 		_assigned_text = value
+		text_buffer.clear()
+		text_buffer.add_string(_assigned_text, font, font_size)
+		
