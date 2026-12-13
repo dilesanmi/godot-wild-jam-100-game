@@ -1,11 +1,14 @@
 [gd_scene format=3 uid="uid://b2lsrqoklpd3c"]
 
+[ext_resource type="Script" uid="uid://b5qe1em3mb7i8" path="res://scripts/word_bank_label.gd" id="1_8taq5"]
+
 [node name="WordBankLabel" type="Label" unique_id=842888026]
 custom_minimum_size = Vector2(200, 50)
 offset_right = 40.0
 offset_bottom = 23.0
-mouse_filter = 1
+mouse_filter = 0
 theme_override_font_sizes/font_size = 32
 text = "TEST"
 horizontal_alignment = 1
 vertical_alignment = 1
+script = ExtResource("1_8taq5")

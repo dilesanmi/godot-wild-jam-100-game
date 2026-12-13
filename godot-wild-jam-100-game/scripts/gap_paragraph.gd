@@ -40,8 +40,12 @@ func _gui_input(event: InputEvent) -> void:
 				if blank_data.rect.has_point(mb.position):
 					_handle_blank_clicked(blank_data)
 					break
-	
+
+
 func _handle_new_blank(from_index: int, to_index: int, blank_text: String, at_position: Vector2) -> void:
+	# The RichTextLabel node doesn't expose a way to access its underlying text buffers. We
+	# use our own buffer that takes the string value and font properties, and gives us a good
+	# estimate for the size of the rendered text.
 	_blanks_text_buffer.clear()
 	_blanks_text_buffer.add_string(blank_text, get_theme_font("normal_font"), get_theme_font_size("normal_font_size"))
 	
@@ -55,7 +59,15 @@ func _handle_new_blank(from_index: int, to_index: int, blank_text: String, at_po
 	blank_data.rect = blank_rect
 	blank_data.span = Vector2i(from_index, to_index)
 	
+	# Only updating data now, blanks already registered.
+	if _blanks_parsed:
+		_blanks_index_map[blank_data.span].rect = blank_data.rect
+		return
+	
 	_blanks.push_back(blank_data)
+	_blanks_index_map[blank_data.span] = blank_data
+	prints("new blank", blank_data)
+	
 
 func _can_drop_data(at_position: Vector2, data: Variant) -> bool:
 	# Find out if we're hovering over one of the blanks.
@@ -145,6 +157,17 @@ func _validate_results() -> void:
 class WordBlank:
 	var rect: Rect2 = Rect2()
 	var _assigned_text: String = ""
+	var allowed_text: PackedStringArray = []
+	var span: Vector2i = Vector2i(-1, -1)
+	
+	var text_buffer: TextLine = TextLine.new()
+	
+	func _to_string() -> String:
+		return "(%s) %s <- %s" % [ rect, allowed_text, _assigned_text ]
+	
+	
+	func is_assigned_valid() -> bool:
+		return _assigned_text in allowed_text
 	
 	func set_assigned_text(value: String) -> void:
 		if _assigned_text == value:

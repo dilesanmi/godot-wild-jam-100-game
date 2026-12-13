@@ -4,7 +4,7 @@ class_name BlankEffect extends RichTextEffect
 signal blank_found(from_index: int, to_index: int, value: String, position: Vector2)
 
 var bbcode: String = "blank"
-var parsing_blanks: bool = false:
+var parsing_blanks: bool = true:
 	set = set_parsing_blanks
 
 var _current_blank_index: int = -1
@@ -32,13 +32,14 @@ func _process_blank(char_data: CharFXTransform) -> void:
 	
 	if char_data.relative_index == 0:
 		_current_blank_index = char_data.range.x
-		_current_blank_value = char_data.env["?"]
+		#_current_blank_value = char_data.env["?"]
 		_current_blank_position = char_data.transform.origin
 	
 	_current_blank_end = char_data.range.y
 
 
 func _notify_blank_found() -> void:
+	print("BLANK HAS BEEN FOUND")
 	blank_found.emit(_current_blank_index, _current_blank_end, _current_blank_value, _current_blank_position)
 	
 	_current_blank_index = -1

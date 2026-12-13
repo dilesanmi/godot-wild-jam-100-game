@@ -1,3 +1,9 @@
-[gd_resource type="Theme" format=3 uid="uid://c4fbwitjpwwdj"]
+[gd_resource type="Texture2D" script_class="StyleTexture" format=3 uid="uid://c4fbwitjpwwdj"]
+
+[ext_resource type="Script" uid="uid://drsixaoyafr57" path="res://scripts/ui/StyleTexture.gd" id="1_b5cnf"]
 
 [resource]
+resource_local_to_scene = false
+resource_name = ""
+script = ExtResource("1_b5cnf")
+metadata/_custom_type_script = "uid://drsixaoyafr57"
