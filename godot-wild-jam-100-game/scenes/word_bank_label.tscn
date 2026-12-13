@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://b2lsrqoklpd3c"]
+
+[node name="WordBankLabel" type="Label" unique_id=842888026]
+custom_minimum_size = Vector2(200, 50)
+offset_right = 40.0
+offset_bottom = 23.0
+mouse_filter = 1
+theme_override_font_sizes/font_size = 32
+text = "TEST"
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -48,8 +48,7 @@ anchor_right = 1.0
 offset_bottom = 67.0
 grow_horizontal = 2
 theme_override_font_sizes/font_size = 48
-text = "GWJ100
-"
+text = "godot-wild-jam-100-game"
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("2_wu84c")

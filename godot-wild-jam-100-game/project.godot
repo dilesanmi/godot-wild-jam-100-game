@@ -22,6 +22,7 @@ buses/default_bus_layout="uid://dvj2k7lho4e54"
 [autoload]
 
 Dialogic="*res://addons/dialogic/Core/DialogicGameHandler.gd"
+GlobalController="*uid://smnkchphn0l"
 
 [clean_copy_examples]
 
