@@ -130,12 +130,11 @@ func _process_blanks() -> void:
 	if blank_effect.parsing_blanks:
 		blank_effect.parsing_blanks = false
 		_blanks_parsed = true
-		#_validate_dossier()
-		
-		
+
 
 #Assign the word placed into the blank
 func _handle_blank_assigned(blank_data: WordBlank, text_value: String) -> void:
+	
 	blank_data.set_assigned_text(text_value, get_theme_font("normal_font"),
 	get_theme_font_size("normal_font_size"))
 	prints("assigned", blank_data)
@@ -152,15 +151,11 @@ func _verify_results() -> void:
 	
 	for blank_data in _blanks:
 		if blank_data.is_assigned_valid():
-			valid_count += 1
-	#
-	#_result_label.text = "%d/%d" % [ valid_count, total_count ]
-	#if total_count == 0:
-	#	_result_label.remove_theme_color_override("font_color")
-	#elif valid_count < total_count:
-	#	_result_label.add_theme_color_override("font_color", get_theme_color("failure_color", "DossierResultLabel"))
-	#else:
-	#	_result_label.add_theme_color_override("font_color", get_theme_color("success_color", "DossierResultLabel"))
+			valid_count += 2
+		elif blank_data.is_assigned_acceptable():
+			valid_count+=1
+		else:
+			valid_count-=1
 
 
 class WordBlank:

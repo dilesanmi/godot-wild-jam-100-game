@@ -1,0 +1,4 @@
+Deliver a speech at the podium?
+- Yes
+	do SceneLoader.load_scene("uid://8hxgw2p17n5f")
+- Nahhh

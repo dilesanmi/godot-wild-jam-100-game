@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://opwl74lykl6m" path="res://scripts/word_bank.gd" id="1_mi44j"]
 [ext_resource type="Script" uid="uid://di1rne8irvr3y" path="res://scripts/text_blank_effect.gd" id="2_1bud2"]
 [ext_resource type="Script" uid="uid://c2ormsittqhmr" path="res://scripts/gap_paragraph.gd" id="2_b03hs"]
+[ext_resource type="PackedScene" uid="uid://bkcsjsk2ciff" path="res://addons/maaacks_music_controller/base/scenes/music_players/background_music_player.tscn" id="4_7x3oq"]
+[ext_resource type="AudioStream" uid="uid://dbe3r6yr0evy2" path="res://assets/audio/SpeakYourMind.mp3" id="5_q41bp"]
 
 [sub_resource type="RichTextEffect" id="RichTextEffect_b03hs"]
 script = ExtResource("2_1bud2")
@@ -44,6 +46,9 @@ offset_bottom = 404.0
 layout_mode = 2
 theme_override_font_sizes/normal_font_size = 24
 bbcode_enabled = true
-text = "Overthrow thy king is a [blank ?=silly][img]res://style/blank_box_texture.tres[/img][/blank] game."
+text = "Overthrow thy king is a [blank ?=silly;great;awesome][img]res://style/blank_box_texture.tres[/img][/blank] game."
 custom_effects = [SubResource("RichTextEffect_b03hs")]
 script = ExtResource("2_b03hs")
+
+[node name="BackgroundMusicPlayer" parent="." unique_id=2047226873 instance=ExtResource("4_7x3oq")]
+stream = ExtResource("5_q41bp")

@@ -2,14 +2,15 @@ class_name WordBank extends HFlowContainer
 
 const ENTRY_SCENE := preload("res://scenes/word_bank_label.tscn")
 
-var _clues: PackedStringArray = PackedStringArray()
-
+var _words: PackedStringArray = PackedStringArray()
 
 func _ready() -> void:
-	_add_selected_clue("PIZZA")
 
-func _add_selected_clue(text: String) -> void:
-	if _clues.has(text):
+	for word in GlobalController.available_words:
+		_add_available_word(word)
+
+func _add_available_word(text: String) -> void:
+	if _words.has(text):
 		return
 	
 	var label := ENTRY_SCENE.instantiate()
@@ -22,7 +23,19 @@ func _add_selected_clue(text: String) -> void:
 		Callable()
 	)
 	
-	_clues.push_back(text)
+	_words.push_back(text)
+	
+func use_word(text: String) -> void:
+	_words.erase(text)
+
+	for child in get_children():
+		if child is Label and child.text == text:
+			child.queue_free()
+			break
+
+
+func return_word(text: String) -> void:
+	_add_available_word(text)
 
 
 func _get_clue_drag_data(_at_position:Vector2, text: String) -> Variant:
