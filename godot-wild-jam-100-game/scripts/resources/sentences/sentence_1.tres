@@ -4,5 +4,5 @@
 
 [resource]
 script = ExtResource("1_u1hi1")
-sentence_text = "I believe that this country in desperate need of  [blank ?=change;food;money][img]res://style/blank_box_texture.tres[/img][/blank]"
+sentence_text = "I believe that this country in desperate need of  [blank ?=change:5;food:3;money:1][img]res://style/blank_box_texture.tres[/img][/blank]"
 metadata/_custom_type_script = "uid://dnj21ydlp5bs2"

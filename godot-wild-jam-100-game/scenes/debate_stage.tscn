@@ -1,8 +1,11 @@
 [gd_scene format=3 uid="uid://8hxgw2p17n5f"]
 
 [ext_resource type="Script" uid="uid://opwl74lykl6m" path="res://scripts/word_bank.gd" id="1_mi44j"]
+[ext_resource type="Script" uid="uid://f1pejtjtwu1u" path="res://scenes/speech_manager.gd" id="1_q41bp"]
 [ext_resource type="Script" uid="uid://di1rne8irvr3y" path="res://scripts/text_blank_effect.gd" id="2_1bud2"]
 [ext_resource type="Script" uid="uid://c2ormsittqhmr" path="res://scripts/gap_paragraph.gd" id="2_b03hs"]
+[ext_resource type="Script" uid="uid://dsqoafbtx0hv6" path="res://scripts/resources/SpeechLevel.gd" id="2_kjprt"]
+[ext_resource type="Resource" uid="uid://okn23t5r7l5f" path="res://scripts/resources/levels/level_0.tres" id="3_72di7"]
 [ext_resource type="PackedScene" uid="uid://bkcsjsk2ciff" path="res://addons/maaacks_music_controller/base/scenes/music_players/background_music_player.tscn" id="4_7x3oq"]
 [ext_resource type="AudioStream" uid="uid://dbe3r6yr0evy2" path="res://assets/audio/SpeakYourMind.mp3" id="5_q41bp"]
 
@@ -12,9 +15,15 @@ metadata/_custom_type_script = "uid://di1rne8irvr3y"
 
 [node name="DebateStage" type="Node2D" unique_id=1096205078]
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1561401194]
+[node name="SpeechManager" type="Node2D" parent="." unique_id=1971415737 node_paths=PackedStringArray("gap_paragraph", "declare_button")]
+unique_name_in_owner = true
+script = ExtResource("1_q41bp")
+levels = Array[ExtResource("2_kjprt")]([ExtResource("3_72di7")])
+gap_paragraph = NodePath("../WordPanel/GapParagraphMargin/GapParagraph")
+declare_button = NodePath("../Button")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=1220467019]
+visible = false
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -29,26 +38,55 @@ grow_vertical = 2
 size_flags_horizontal = 0
 mouse_filter = 2
 
-[node name="WordBank" type="HFlowContainer" parent="." unique_id=933417083]
-offset_left = 229.0
-offset_top = 413.0
-offset_right = 1045.0
-offset_bottom = 594.0
-script = ExtResource("1_mi44j")
+[node name="BackgroundMusicPlayer" parent="." unique_id=2047226873 instance=ExtResource("4_7x3oq")]
+stream = ExtResource("5_q41bp")
 
-[node name="GapParagraphMargin" type="MarginContainer" parent="." unique_id=538182470]
-offset_left = 259.0
-offset_top = 161.0
-offset_right = 1027.0
-offset_bottom = 404.0
+[node name="Panel" type="Panel" parent="." unique_id=1357641962]
+offset_left = 30.0
+offset_top = 461.0
+offset_right = 248.0
+offset_bottom = 682.0
 
-[node name="GapParagraph" type="RichTextLabel" parent="GapParagraphMargin" unique_id=1867023191]
+[node name="WordPanel" type="Panel" parent="." unique_id=2046299833]
+offset_left = 222.0
+offset_top = 70.0
+offset_right = 1076.0
+offset_bottom = 552.0
+
+[node name="GapParagraphMargin" type="MarginContainer" parent="WordPanel" unique_id=538182470]
+layout_mode = 0
+offset_left = 61.0
+offset_top = 26.0
+offset_right = 829.0
+offset_bottom = 269.0
+
+[node name="GapParagraph" type="RichTextLabel" parent="WordPanel/GapParagraphMargin" unique_id=1867023191]
 layout_mode = 2
 theme_override_font_sizes/normal_font_size = 24
 bbcode_enabled = true
-text = "Overthrow thy king is a [blank ?=silly;great;awesome][img]res://style/blank_box_texture.tres[/img][/blank] game."
+text = "Overthrow thy king is a [blank ?=silly:1;poor:3;awesome:5][img]res://style/blank_box_texture.tres[/img][/blank] game."
 custom_effects = [SubResource("RichTextEffect_b03hs")]
 script = ExtResource("2_b03hs")
 
-[node name="BackgroundMusicPlayer" parent="." unique_id=2047226873 instance=ExtResource("4_7x3oq")]
-stream = ExtResource("5_q41bp")
+[node name="WordBank" type="HFlowContainer" parent="WordPanel" unique_id=933417083]
+layout_mode = 0
+offset_left = 31.0
+offset_top = 278.0
+offset_right = 847.0
+offset_bottom = 459.0
+script = ExtResource("1_mi44j")
+
+[node name="Button" type="Button" parent="." unique_id=1619295939]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 969.0
+offset_top = 532.0
+offset_right = 1174.0
+offset_bottom = 628.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 22
+text = "DECLARE"

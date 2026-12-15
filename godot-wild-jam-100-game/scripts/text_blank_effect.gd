@@ -72,3 +72,6 @@ func set_parsing_blanks(value: bool) -> void:
 	# Make sure we notify about the final blank.
 	if not parsing_blanks && not _current_blank_index == -1:
 		_notify_blank_found()
+
+func get_parsing_blanks():
+	return parsing_blanks

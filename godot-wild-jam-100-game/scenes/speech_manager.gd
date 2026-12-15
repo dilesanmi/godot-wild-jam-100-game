@@ -1,0 +1,69 @@
+class_name SpeechManager extends Node2D
+
+signal speech_declared
+signal sentence_started(update_only:bool)
+
+@export var levels: Array[SpeechLevel] = []
+@export var gap_paragraph: GapParagraph
+@export var declare_button: Button
+
+var current_level: SpeechLevel
+var sentence_index:= 0
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	declare_button.pressed.connect(_on_declare_button_pressed)
+	Dialogic.timeline_ended.connect(_on_dialogue_finished)
+	load_level()
+	load_sentence()
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+
+
+func load_level() -> void:
+	current_level= levels[GlobalController.level_number]
+	
+
+
+func load_sentence() -> void:
+	if sentence_index>current_level.sentences.size()-1:
+		print("ALL SENTENCES ARE DONESIES")
+		_on_level_ended()
+	else:
+		print("SENTENCE LOADED")
+		gap_paragraph.text=current_level.sentences[sentence_index].sentence_text
+
+func _on_level_ended():
+	#Show the popularity you have then end level
+	SceneLoader.load_scene("uid://4varvacq8ogh")
+
+func _on_declare_button_pressed():
+	speech_declared.emit()
+	sentence_index+=1
+
+	var timeline: String
+	var percentage= (float(gap_paragraph.get_score())/
+	float(gap_paragraph.get_max_score()))*100.0
+	
+	print(gap_paragraph.get_score())
+	print(gap_paragraph.get_max_score())
+	print("PERCENTAGE:",percentage)
+	
+	if(percentage==100):
+		timeline="perfect_score"
+	elif(percentage>50):
+		timeline="high_score"
+	elif(percentage>20):
+		timeline="low_score"
+	else:
+		timeline="bad_score"
+		
+	Dialogic.start(timeline)
+
+
+func _on_dialogue_finished():
+	sentence_started.emit(false)
+	load_sentence()

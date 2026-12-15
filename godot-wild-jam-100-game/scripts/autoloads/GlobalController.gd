@@ -1,12 +1,9 @@
 extends Node
 
-signal clue_selected
-signal blank_found
 
-
+var level_number: int
 var popularity_points: int
 var available_words: PackedStringArray = PackedStringArray()
-
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -17,6 +14,7 @@ func _ready() -> void:
 	register_word("food")
 	register_word("poor")
 	register_word("king")
+	
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

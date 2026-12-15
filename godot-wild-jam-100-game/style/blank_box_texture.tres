@@ -3,13 +3,13 @@
 [ext_resource type="Script" uid="uid://drsixaoyafr57" path="res://scripts/ui/StyleTexture.gd" id="1_b5cnf"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i4vfd"]
-bg_color = Color(0.99607843, 0.078431375, 0.8509804, 1)
+bg_color = Color(0.6564978, 0.40143716, 0.34901926, 1)
 
 [resource]
 resource_local_to_scene = false
 resource_name = ""
 script = ExtResource("1_b5cnf")
 stylebox = SubResource("StyleBoxFlat_i4vfd")
-width = 90
+width = 120
 height = 50
 metadata/_custom_type_script = "uid://drsixaoyafr57"

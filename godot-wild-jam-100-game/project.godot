@@ -35,6 +35,10 @@ copy_path="res://addons/maaacks_menus_template/examples/"
 
 directories/dch_directory={}
 directories/dtl_directory={
+"bad_score": "res://dialogic/timelines/bad_score.dtl",
+"high_score": "res://dialogic/timelines/high_score.dtl",
+"low_score": "res://dialogic/timelines/low_score.dtl",
+"perfect_score": "res://dialogic/timelines/perfect_score.dtl",
 "podium_start": "res://dialogic/timelines/podium_start.dtl",
 "test_timeline": "res://dialogic/timelines/test_timeline.dtl",
 "timeline": "res://dialogic/timelines/timeline.dtl"
