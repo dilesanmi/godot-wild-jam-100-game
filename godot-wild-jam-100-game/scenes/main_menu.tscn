@@ -4,6 +4,8 @@
 [ext_resource type="Script" uid="uid://bkwlopi4qn32o" path="res://addons/maaacks_menus_template/base/nodes/labels/config_name_label.gd" id="2_wu84c"]
 [ext_resource type="Script" uid="uid://1nf36h0gms3q" path="res://addons/maaacks_menus_template/base/nodes/utilities/capture_focus.gd" id="3_8ln24"]
 [ext_resource type="PackedScene" uid="uid://cwt4p3bufkke5" path="res://addons/maaacks_menus_template/base/nodes/windows/confirmation_popup_window_panel.tscn" id="4_rtw2f"]
+[ext_resource type="PackedScene" uid="uid://bkcsjsk2ciff" path="res://addons/maaacks_music_controller/base/scenes/music_players/background_music_player.tscn" id="5_rtw2f"]
+[ext_resource type="AudioStream" uid="uid://di72o74ulbp64" path="res://assets/audio/TitleMenu.mp3" id="6_oa1go"]
 
 [node name="main_menu" type="Control" unique_id=147405150]
 layout_mode = 3
@@ -13,6 +15,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_l6cm7")
+start_scene_path = "uid://4varvacq8ogh"
+game_scene_path = "uid://4varvacq8ogh"
 
 [node name="BackgroundTextureRect" type="TextureRect" parent="." unique_id=360926373]
 layout_mode = 1
@@ -35,7 +39,8 @@ grow_vertical = 2
 
 [node name="TitleMargin" type="MarginContainer" parent="BackgroundTextureRect/MenuContainer" unique_id=391560958]
 layout_mode = 2
-theme_override_constants/margin_top = 24
+offset_transform_enabled = true
+theme_override_constants/margin_top = 120
 
 [node name="TitleContainer" type="Control" parent="BackgroundTextureRect/MenuContainer/TitleMargin" unique_id=1660432309]
 layout_mode = 2
@@ -47,13 +52,15 @@ anchors_preset = 10
 anchor_right = 1.0
 offset_bottom = 67.0
 grow_horizontal = 2
-theme_override_font_sizes/font_size = 48
-text = "godot-wild-jam-100-game"
+theme_override_font_sizes/font_size = 72
+text = "OVERTHROW THY KING"
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("2_wu84c")
+auto_update = false
 
 [node name="SubTitleMargin" type="MarginContainer" parent="BackgroundTextureRect/MenuContainer" unique_id=2036036006]
+visible = false
 layout_mode = 2
 theme_override_constants/margin_top = 92
 
@@ -90,22 +97,23 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -64.0
-offset_top = -104.0
-offset_right = 64.0
-offset_bottom = 104.0
+offset_left = -119.0
+offset_top = -138.0
+offset_right = 9.0
+offset_bottom = 70.0
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(2, 2)
 size_flags_horizontal = 4
 theme_override_constants/separation = 16
 alignment = 1
 vertical = true
 script = ExtResource("3_8ln24")
 
-[node name="NewGameButton" type="Button" parent="BackgroundTextureRect/MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" unique_id=1849445656]
+[node name="StartButton" type="Button" parent="BackgroundTextureRect/MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" unique_id=1849445656]
 unique_name_in_owner = true
 layout_mode = 2
-text = "New Game"
+text = "Play"
 
 [node name="OptionsButton" type="Button" parent="BackgroundTextureRect/MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" unique_id=824280490]
 unique_name_in_owner = true
@@ -130,3 +138,6 @@ layout_mode = 2
 ui_cancel_closes = false
 title = "Exit Game?"
 text = "Really exit the game?"
+
+[node name="BackgroundMusicPlayer" parent="." unique_id=2047226873 instance=ExtResource("5_rtw2f")]
+stream = ExtResource("6_oa1go")

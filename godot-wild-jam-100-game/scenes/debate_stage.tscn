@@ -41,7 +41,7 @@ mouse_filter = 2
 [node name="BackgroundMusicPlayer" parent="." unique_id=2047226873 instance=ExtResource("4_7x3oq")]
 stream = ExtResource("5_q41bp")
 
-[node name="Panel" type="Panel" parent="." unique_id=1357641962]
+[node name="LivePeasantReaction" type="Panel" parent="." unique_id=1357641962]
 offset_left = 30.0
 offset_top = 461.0
 offset_right = 248.0
@@ -76,6 +76,15 @@ offset_right = 847.0
 offset_bottom = 459.0
 script = ExtResource("1_mi44j")
 
+[node name="Label" type="Label" parent="WordPanel" unique_id=1457476977]
+layout_mode = 0
+offset_left = 7.0
+offset_top = -33.0
+offset_right = 459.0
+offset_bottom = 1.0
+theme_override_font_sizes/font_size = 24
+text = "What should I say?..."
+
 [node name="Button" type="Button" parent="." unique_id=1619295939]
 anchors_preset = 8
 anchor_left = 0.5
@@ -90,3 +99,9 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/font_size = 22
 text = "DECLARE"
+
+[node name="PopularityMeter" type="ProgressBar" parent="." unique_id=314054319]
+offset_left = 44.0
+offset_top = 67.0
+offset_right = 192.0
+offset_bottom = 412.0

@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="godot-wild-jam-100-game"
-run/main_scene="uid://ctmk3mimxlpdl"
+run/main_scene="uid://dgc6lcn42mu7o"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -38,12 +38,53 @@ directories/dtl_directory={
 "bad_score": "res://dialogic/timelines/bad_score.dtl",
 "high_score": "res://dialogic/timelines/high_score.dtl",
 "low_score": "res://dialogic/timelines/low_score.dtl",
+"opening": "res://dialogic/timelines/opening.dtl",
 "perfect_score": "res://dialogic/timelines/perfect_score.dtl",
 "podium_start": "res://dialogic/timelines/podium_start.dtl",
 "test_timeline": "res://dialogic/timelines/test_timeline.dtl",
 "timeline": "res://dialogic/timelines/timeline.dtl"
 }
-layout/style_directory={}
+layout/style_directory={
+"": "res://dialogic/style/normal_textbox_style.tres",
+"normal_textbox_style": "res://dialogic/style/normal_textbox_style.tres",
+"screen_text_style": "res://dialogic/style/screen_text_style.tres"
+}
+layout/style_list=["res://dialogic/style/screen_text_style.tres", "res://dialogic/style/normal_textbox_style.tres"]
+layout/default_style="res://dialogic/style/normal_textbox_style.tres"
+text/letter_speed=0.015
+text/initial_text_reveal_skippable=true
+text/text_reveal_skip_delay=0.1
+text/advance_delay=0.1
+text/autoadvance_per_character_delay=0.1
+text/autoadvance_ignored_characters_enabled=true
+animations/join_default_length=0.5
+animations/join_default_wait=true
+animations/leave_default_length=0.5
+animations/leave_default_wait=true
+animations/cross_fade_default_length=0.5
+choices/autofocus_first=true
+choices/delay=0.2
+choices/reveal_delay=0
+choices/reveal_by_input=false
+save/autosave_delay=60.0
+save/encryption_on_exports_only=true
+audio/type_sound_bus="SFX"
+text/autopauses={}
+audio/channel_defaults={
+"": {
+"audio_bus": "SFX",
+"fade_length": 0.0,
+"loop": false,
+"volume": 0.0
+},
+"music": {
+"audio_bus": "Music",
+"fade_length": 0.0,
+"loop": true,
+"volume": 0.0
+}
+}
+glossary/default_case_sensitive=true
 
 [display]
 
