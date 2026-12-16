@@ -4,7 +4,7 @@ class_name GapParagraph extends RichTextLabel
 @onready var speech_manager: Node2D = %SpeechManager
 
 const BLANK_TEXTURE := preload("res://style/blank_box_texture.tres")
-const PENALTY:=1
+const PENALTY:=3
 
 var _blanks: Array[WordBlank] = []
 

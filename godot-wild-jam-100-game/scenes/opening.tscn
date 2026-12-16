@@ -2,8 +2,6 @@
 
 [ext_resource type="PackedScene" uid="uid://sikc02ddepyt" path="res://addons/maaacks_menus_template/base/nodes/opening/opening.tscn" id="1_tjbcx"]
 [ext_resource type="Script" uid="uid://btomuop0s1ir2" path="res://scripts/ui/opening.gd" id="2_gafq3"]
-[ext_resource type="Texture2D" uid="uid://cxodj5plfb52k" path="res://addons/maaacks_menus_template/assets/godot_engine_logo/logo_vertical_color_dark.png" id="3_fvetl"]
-[ext_resource type="Texture2D" uid="uid://b7bqmd2fo4ie4" path="res://assets/Tiles/FarmLand_Tile.png" id="4_jo2c7"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lki4q"]
 bg_color = Color(0, 0, 0, 1)
@@ -12,7 +10,6 @@ bg_color = Color(0, 0, 0, 1)
 script = ExtResource("2_gafq3")
 next_scene_path = "uid://ctmk3mimxlpdl"
 timelineId = "opening"
-images = Array[Texture2D]([ExtResource("3_fvetl"), ExtResource("4_jo2c7")])
 visible_time = 2.0
 
 [node name="Panel" type="Panel" parent="." index="0" unique_id=940016025]

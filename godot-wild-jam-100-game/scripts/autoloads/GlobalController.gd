@@ -1,5 +1,6 @@
 extends Node
 
+signal popularity_changed(value: int)
 
 var level_number: int
 var popularity_points: int

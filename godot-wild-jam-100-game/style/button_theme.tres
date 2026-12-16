@@ -1,0 +1,11 @@
+[gd_resource type="Theme" format=3 uid="uid://b46ldvo8ondqm"]
+
+[ext_resource type="StyleBox" uid="uid://bdpnwwfeilljn" path="res://style/base_theme/button_hover.tres" id="1_55ipt"]
+[ext_resource type="FontFile" uid="uid://hqnyuiigfcyf" path="res://assets/fonts/Faustina-Bold.ttf" id="1_bej4h"]
+[ext_resource type="StyleBox" uid="uid://q3a4ob6ypcgl" path="res://style/base_theme/button_normal.tres" id="2_bej4h"]
+
+[resource]
+Button/fonts/font = ExtResource("1_bej4h")
+Button/styles/hover = ExtResource("1_55ipt")
+Button/styles/normal = ExtResource("2_bej4h")
+Label/fonts/font = ExtResource("1_bej4h")

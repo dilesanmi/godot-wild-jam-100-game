@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://ca2r33xbi0ues"]
+
+[ext_resource type="Script" uid="uid://bndm4slhcwodc" path="res://scripts/popularity_meter.gd" id="1_g4tod"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g4tod"]
+bg_color = Color(0.595336, 0.1596188, 0.2846586, 1)
+
+[node name="PopularityMeter" type="Control" unique_id=226484925]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_g4tod")
+
+[node name="PopularityBar" type="ProgressBar" parent="." unique_id=2136963253]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 40.0
+offset_right = 113.0
+offset_bottom = 580.0
+theme_override_styles/fill = SubResource("StyleBoxFlat_g4tod")
+max_value = 250.0
+value = 20.0
+fill_mode = 3
+show_percentage = false
+
+[node name="Label" type="Label" parent="." unique_id=1698554274]
+layout_mode = 0
+offset_top = 6.0
+offset_right = 98.0
+offset_bottom = 29.0
+theme_override_font_sizes/font_size = 24
+text = "POPULARITY"

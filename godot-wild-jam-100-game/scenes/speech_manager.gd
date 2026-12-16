@@ -1,5 +1,6 @@
 class_name SpeechManager extends Node2D
 
+signal popularity_changed
 signal speech_declared
 signal sentence_started(update_only:bool)
 
@@ -38,6 +39,7 @@ func load_sentence() -> void:
 
 func _on_level_ended():
 	#Show the popularity you have then end level
+	
 	SceneLoader.load_scene("uid://4varvacq8ogh")
 
 func _on_declare_button_pressed():
@@ -65,5 +67,6 @@ func _on_declare_button_pressed():
 
 
 func _on_dialogue_finished():
+	GlobalController.popularity_changed.emit(GlobalController.popularity_points)
 	sentence_started.emit(false)
 	load_sentence()
