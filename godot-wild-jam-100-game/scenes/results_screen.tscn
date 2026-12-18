@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://cvpve1h2p04a2"]
+
+[ext_resource type="Script" uid="uid://byq738cqtbkyb" path="res://scenes/results_screen.gd" id="1_d57yd"]
+[ext_resource type="FontFile" uid="uid://hqnyuiigfcyf" path="res://assets/fonts/Faustina-Bold.ttf" id="1_j5vbe"]
+[ext_resource type="Theme" uid="uid://b46ldvo8ondqm" path="res://style/button_theme.tres" id="2_d57yd"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cij7f"]
+bg_color = Color(0.0973453, 0.06673617, 0.08941067, 1)
+
+[node name="ResultsScreen" type="Control" unique_id=833648389]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_d57yd")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1387644361]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=1777074022]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -516.0
+offset_top = -304.0
+offset_right = 516.0
+offset_bottom = 304.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_cij7f")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=1009955452]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -501.0
+offset_top = 103.0
+offset_right = 501.0
+offset_bottom = 591.0
+grow_horizontal = 2
+
+[node name="SpeechCompleteLabel" type="Label" parent="Panel/VBoxContainer" unique_id=612721674]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_j5vbe")
+theme_override_font_sizes/font_size = 72
+text = "SPEECH COMPLETE!"
+horizontal_alignment = 1
+
+[node name="PopularityLabel" type="Label" parent="Panel/VBoxContainer" unique_id=1315954123]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_j5vbe")
+theme_override_font_sizes/font_size = 36
+text = "Popularity: 50 -> 70"
+horizontal_alignment = 1
+
+[node name="ContinueButton" type="Button" parent="Panel/VBoxContainer" unique_id=1826089095]
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("2_d57yd")
+theme_override_font_sizes/font_size = 47
+text = "CARRY ON?"
+
+[connection signal="pressed" from="Panel/VBoxContainer/ContinueButton" to="." method="_on_continue_button_pressed"]

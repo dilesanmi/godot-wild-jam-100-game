@@ -7,14 +7,18 @@ signal sentence_started(update_only:bool)
 @export var levels: Array[SpeechLevel] = []
 @export var gap_paragraph: GapParagraph
 @export var declare_button: Button
+@export var results_screen: Control
+
 
 var current_level: SpeechLevel
 var sentence_index:= 0
+var starting_popularity:int
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	declare_button.pressed.connect(_on_declare_button_pressed)
 	Dialogic.timeline_ended.connect(_on_dialogue_finished)
+	starting_popularity= GlobalController.popularity_points
 	load_level()
 	load_sentence()
 
@@ -25,7 +29,7 @@ func _process(delta: float) -> void:
 
 
 func load_level() -> void:
-	current_level= levels[GlobalController.level_number]
+	current_level= levels[GlobalController.level_index]
 	
 
 
@@ -39,8 +43,9 @@ func load_sentence() -> void:
 
 func _on_level_ended():
 	#Show the popularity you have then end level
+	GlobalController.level_index+=1
+	results_screen.show_results(starting_popularity)
 	
-	SceneLoader.load_scene("uid://4varvacq8ogh")
 
 func _on_declare_button_pressed():
 	speech_declared.emit()

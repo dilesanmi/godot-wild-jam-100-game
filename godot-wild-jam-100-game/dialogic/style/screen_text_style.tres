@@ -36,6 +36,7 @@ overrides = {
 "box_color_use_global": "false",
 "box_margin_bottom": "300.0",
 "box_size": "Vector2(1000, 150)",
+"normal_font": "\"res://assets/fonts/Faustina-Bold.ttf\"",
 "text_alignment": "1",
 "text_size": "36.0",
 "text_use_global_color": "false",

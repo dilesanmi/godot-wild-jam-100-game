@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://d4cametytc4yw"]
+
+[ext_resource type="PackedScene" uid="uid://4varvacq8ogh" path="res://scenes/castle_town.tscn" id="1_igqib"]
+
+[node name="CastleTown" unique_id=1132561120 instance=ExtResource("1_igqib")]

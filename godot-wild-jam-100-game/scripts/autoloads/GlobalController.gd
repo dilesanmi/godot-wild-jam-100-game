@@ -2,7 +2,7 @@ extends Node
 
 signal popularity_changed(value: int)
 
-var level_number: int
+var level_index: int
 var popularity_points: int
 var available_words: PackedStringArray = PackedStringArray()
 
@@ -17,10 +17,6 @@ func _ready() -> void:
 	register_word("king")
 	
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-	
 	
 func register_word(word: String) -> void:
 	if not available_words.has(word):

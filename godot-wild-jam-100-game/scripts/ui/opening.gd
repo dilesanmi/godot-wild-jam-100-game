@@ -70,8 +70,8 @@ func _event_is_mouse_button_released(event : InputEvent) -> bool:
 func _unhandled_input(event : InputEvent) -> void:
 	if _event_skips_intro(event):
 		SceneLoader.load_scene(get_next_scene_path())
-	elif _event_skips_image(event):
-		_show_next_image(false)
+	#elif _event_skips_image(event):
+	#	_show_next_image(false)
 
 func _gui_input(event : InputEvent) -> void:
 	if _event_is_mouse_button_released(event):

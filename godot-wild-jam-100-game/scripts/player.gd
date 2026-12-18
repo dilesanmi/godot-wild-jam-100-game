@@ -14,7 +14,7 @@ const KNOCKBACK_FORCE=50
 var max_health: int
 var health : int
 
-var last_direction:= Vector2.DOWN
+var last_direction:= Vector2.UP
 var is_alive:bool=true
 var can_move:=true
 var is_attacking: bool

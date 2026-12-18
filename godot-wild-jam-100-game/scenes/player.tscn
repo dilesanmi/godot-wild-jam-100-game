@@ -421,7 +421,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dqkch"]
-size = Vector2(26, 31)
+size = Vector2(29, 65)
 
 [node name="Player" type="CharacterBody2D" unique_id=1236810607]
 collision_mask = 3
@@ -430,10 +430,10 @@ script = ExtResource("1_g2els")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1529641741]
 scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_ha2mi")
-animation = &"dying"
+animation = &"idle_up"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=650234714]
-position = Vector2(0, -2.5)
+position = Vector2(-0.5, -4.5)
 shape = SubResource("RectangleShape2D_dqkch")
 
 [node name="SFX" type="Node2D" parent="." unique_id=293039390]
