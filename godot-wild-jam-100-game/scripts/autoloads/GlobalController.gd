@@ -13,14 +13,26 @@ func _ready() -> void:
 	register_word("decrease")
 	register_word("taxes")
 	register_word("food")
+	register_word("money")
 	register_word("poor")
-	register_word("king")
-	
+	register_word("silly")
 
-	
+
 func register_word(word: String) -> void:
 	if not available_words.has(word):
 		available_words.append(word)
+
+
+func get_new_word(word: String) -> void:
+	if not available_words.has(word):
+		available_words.append(word)
+		Dialogic.start("new_single_word_get")
+
+
+func register_word_list(words: PackedStringArray) -> void:
+	for word in words:
+		register_word(word)
+		Dialogic.start("new_words_get")
 
 
 func unregister_word(word: String) -> void:

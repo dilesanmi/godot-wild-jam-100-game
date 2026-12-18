@@ -3,8 +3,14 @@
 [ext_resource type="Script" uid="uid://bndm4slhcwodc" path="res://scripts/popularity_meter.gd" id="1_g4tod"]
 [ext_resource type="Theme" uid="uid://b46ldvo8ondqm" path="res://style/button_theme.tres" id="2_8ekw1"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jo2c7"]
+bg_color = Color(0, 0, 0, 0.34509805)
+border_blend = true
+shadow_color = Color(0, 0, 0, 0.09803922)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g4tod"]
 bg_color = Color(0.595336, 0.1596188, 0.2846586, 1)
+border_color = Color(0, 0, 0, 1)
 
 [node name="PopularityMeter" type="Control" unique_id=226484925]
 layout_mode = 3
@@ -19,6 +25,7 @@ offset_left = 36.0
 offset_top = 40.0
 offset_right = 113.0
 offset_bottom = 580.0
+theme_override_styles/background = SubResource("StyleBoxFlat_jo2c7")
 theme_override_styles/fill = SubResource("StyleBoxFlat_g4tod")
 max_value = 250.0
 value = 20.0

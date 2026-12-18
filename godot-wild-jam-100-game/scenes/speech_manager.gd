@@ -46,6 +46,7 @@ func _on_level_ended():
 	GlobalController.level_index+=1
 	results_screen.show_results(starting_popularity)
 	
+	
 
 func _on_declare_button_pressed():
 	speech_declared.emit()
@@ -63,7 +64,7 @@ func _on_declare_button_pressed():
 		timeline="perfect_score"
 	elif(percentage>50):
 		timeline="high_score"
-	elif(percentage>20):
+	elif(percentage>=0):
 		timeline="low_score"
 	else:
 		timeline="bad_score"

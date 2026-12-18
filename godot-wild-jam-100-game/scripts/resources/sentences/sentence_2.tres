@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="GapSentence" format=3 uid="uid://ba2tvy2d8oj1b"]
+
+[ext_resource type="Script" uid="uid://dnj21ydlp5bs2" path="res://scripts/resources/BlankSentence.gd" id="1_7rh1s"]
+
+[resource]
+script = ExtResource("1_7rh1s")
+sentence_text = "The leaders need to treat us peasants with a lot more [blank ?=respect:5;food:3;money:1][img]res://style/blank_box_texture.tres[/img][/blank]"
+metadata/_custom_type_script = "uid://dnj21ydlp5bs2"

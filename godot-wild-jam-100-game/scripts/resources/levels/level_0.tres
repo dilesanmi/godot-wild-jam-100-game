@@ -4,8 +4,9 @@
 [ext_resource type="Script" uid="uid://dnj21ydlp5bs2" path="res://scripts/resources/BlankSentence.gd" id="2_5yltw"]
 [ext_resource type="Resource" uid="uid://biruvjq1b6x68" path="res://scripts/resources/sentences/sentence_0.tres" id="3_teqop"]
 [ext_resource type="Resource" uid="uid://gmyc7xne7uxb" path="res://scripts/resources/sentences/sentence_1.tres" id="4_wy4xy"]
+[ext_resource type="Resource" uid="uid://b1jbmmqbl4j5l" path="res://scripts/resources/sentences/sentence_4.tres" id="5_wy4xy"]
 
 [resource]
 script = ExtResource("1_0mdco")
-sentences = Array[ExtResource("2_5yltw")]([ExtResource("3_teqop"), ExtResource("4_wy4xy")])
+sentences = Array[ExtResource("2_5yltw")]([ExtResource("3_teqop"), ExtResource("4_wy4xy"), ExtResource("5_wy4xy")])
 metadata/_custom_type_script = "uid://dsqoafbtx0hv6"

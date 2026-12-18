@@ -39,23 +39,31 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_cij7f")
 
+[node name="RichTextLabel" type="RichTextLabel" parent="Panel" unique_id=249575086]
+show_behind_parent = true
+top_level = true
+layout_mode = 0
+offset_left = 295.0
+offset_top = 81.0
+offset_right = 1297.0
+offset_bottom = 286.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_fonts/normal_font = ExtResource("1_j5vbe")
+theme_override_font_sizes/normal_font_size = 72
+bbcode_enabled = true
+text = "[wave] SPEECH COMPLETE!"
+
 [node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=1009955452]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
 offset_left = -501.0
-offset_top = 103.0
+offset_top = 236.0
 offset_right = 501.0
 offset_bottom = 591.0
 grow_horizontal = 2
-
-[node name="SpeechCompleteLabel" type="Label" parent="Panel/VBoxContainer" unique_id=612721674]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("1_j5vbe")
-theme_override_font_sizes/font_size = 72
-text = "SPEECH COMPLETE!"
-horizontal_alignment = 1
 
 [node name="PopularityLabel" type="Label" parent="Panel/VBoxContainer" unique_id=1315954123]
 layout_mode = 2

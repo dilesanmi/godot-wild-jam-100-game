@@ -8,6 +8,8 @@
 [ext_resource type="Resource" uid="uid://okn23t5r7l5f" path="res://scripts/resources/levels/level_0.tres" id="3_72di7"]
 [ext_resource type="PackedScene" uid="uid://bkcsjsk2ciff" path="res://addons/maaacks_music_controller/base/scenes/music_players/background_music_player.tscn" id="4_7x3oq"]
 [ext_resource type="PackedScene" uid="uid://ca2r33xbi0ues" path="res://scenes/popularity_meter.tscn" id="4_72di7"]
+[ext_resource type="Resource" uid="uid://cfd6ddokdgkgk" path="res://scripts/resources/levels/level_1.tres" id="4_lmmh2"]
+[ext_resource type="Resource" uid="uid://80818mvvwr6x" path="res://scripts/resources/levels/level_2.tres" id="5_5yas5"]
 [ext_resource type="AudioStream" uid="uid://dbe3r6yr0evy2" path="res://assets/audio/SpeakYourMind.mp3" id="5_q41bp"]
 [ext_resource type="Theme" uid="uid://b46ldvo8ondqm" path="res://style/button_theme.tres" id="7_1hpj3"]
 [ext_resource type="FontFile" uid="uid://hqnyuiigfcyf" path="res://assets/fonts/Faustina-Bold.ttf" id="8_5us23"]
@@ -27,7 +29,7 @@ color = Color(0.7094905, 0.64124936, 0.5482523, 1)
 [node name="SpeechManager" type="Node2D" parent="." unique_id=1971415737 node_paths=PackedStringArray("gap_paragraph", "declare_button", "results_screen")]
 unique_name_in_owner = true
 script = ExtResource("1_q41bp")
-levels = Array[ExtResource("2_kjprt")]([ExtResource("3_72di7")])
+levels = Array[ExtResource("2_kjprt")]([ExtResource("3_72di7"), ExtResource("4_lmmh2"), ExtResource("5_5yas5")])
 gap_paragraph = NodePath("../WordPanel/GapParagraphMargin/GapParagraph")
 declare_button = NodePath("../Button")
 results_screen = NodePath("../ResultsScreen")
@@ -103,7 +105,6 @@ offset_top = -33.0
 offset_right = 459.0
 offset_bottom = 1.0
 theme = ExtResource("7_1hpj3")
-theme_override_colors/font_color = Color(0.14509805, 0, 0.25490198, 1)
 theme_override_font_sizes/font_size = 24
 text = "What should I say?..."
 

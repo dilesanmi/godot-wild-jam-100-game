@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SpeechLevel" format=3 uid="uid://80818mvvwr6x"]
+
+[ext_resource type="Script" uid="uid://dsqoafbtx0hv6" path="res://scripts/resources/SpeechLevel.gd" id="1_rvv7a"]
+[ext_resource type="Script" uid="uid://dnj21ydlp5bs2" path="res://scripts/resources/BlankSentence.gd" id="2_2p071"]
+[ext_resource type="Resource" uid="uid://c38e64vk4fdhy" path="res://scripts/resources/sentences/sentence_3.tres" id="3_2p071"]
+
+[resource]
+script = ExtResource("1_rvv7a")
+sentences = Array[ExtResource("2_2p071")]([ExtResource("3_2p071")])
+metadata/_custom_type_script = "uid://dsqoafbtx0hv6"
