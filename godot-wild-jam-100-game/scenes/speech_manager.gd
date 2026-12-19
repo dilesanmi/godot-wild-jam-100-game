@@ -68,7 +68,8 @@ func _on_declare_button_pressed():
 		timeline="low_score"
 	else:
 		timeline="bad_score"
-		
+	
+	#if(current_level.sentences[sentence_index].special_words)
 	Dialogic.start(timeline)
 
 

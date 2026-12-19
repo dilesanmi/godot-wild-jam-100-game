@@ -1,5 +1,37 @@
 [gd_scene format=3 uid="uid://ebco6xulyb2w"]
 
 [ext_resource type="PackedScene" uid="uid://4varvacq8ogh" path="res://scenes/castle_town.tscn" id="1_275x6"]
+[ext_resource type="Script" uid="uid://dvjty2qcqmilr" path="res://scripts/tutorial.gd" id="3_cj7qs"]
+[ext_resource type="PackedScene" uid="uid://cpllkwdf566b5" path="res://scenes/npcs/npc_grey_black.tscn" id="3_drgri"]
+[ext_resource type="PackedScene" uid="uid://cly7uy52011do" path="res://scenes/npcs/npc_dark_grey_white.tscn" id="3_wcbv0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wcbv0"]
+size = Vector2(1030, 728)
 
 [node name="CastleTown" unique_id=1132561120 instance=ExtResource("1_275x6")]
+
+[node name="Player" parent="." index="2" unique_id=1236810607]
+position = Vector2(614, 2012)
+
+[node name="TutorialTrigger2" type="Area2D" parent="BARRIERS" parent_id_path=PackedInt32Array(1804330134) index="2" unique_id=1756254970]
+position = Vector2(0, 6)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BARRIERS/TutorialTrigger2" index="0" unique_id=1015352422]
+position = Vector2(325, 782)
+shape = SubResource("RectangleShape2D_wcbv0")
+
+[node name="TutorialTrigger1" type="Area2D" parent="BARRIERS" parent_id_path=PackedInt32Array(1804330134) index="3" unique_id=1538854070]
+position = Vector2(0, 3)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BARRIERS/TutorialTrigger1" index="0" unique_id=1827014225]
+position = Vector2(290, 2225)
+shape = SubResource("RectangleShape2D_wcbv0")
+
+[node name="NPC2" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="0" unique_id=1650879350 instance=ExtResource("3_drgri")]
+position = Vector2(2126, -135)
+
+[node name="NPC" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="1" unique_id=161855869 instance=ExtResource("3_wcbv0")]
+position = Vector2(264, 692)
+
+[node name="Tutorial" type="Node2D" parent="." index="6" unique_id=1845006044]
+script = ExtResource("3_cj7qs")

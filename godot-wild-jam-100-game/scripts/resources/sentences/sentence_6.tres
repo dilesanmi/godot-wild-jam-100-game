@@ -4,5 +4,5 @@
 
 [resource]
 script = ExtResource("1_yw0bf")
-sentence_text = "The king claims to respect every member of our nation equally. If so, why won't he provide us with [blank ?=increase:5][img]res://style/blank_box_texture.tres[/img][/blank]?"
+sentence_text = "The king claims to respect every member of our nation equally. If so, why won't he provide us with blank ?=increase:5][img]res://style/blank_box_texture.tres[/img][/blank]?"
 metadata/_custom_type_script = "uid://dnj21ydlp5bs2"

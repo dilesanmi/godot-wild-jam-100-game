@@ -16,7 +16,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_l6cm7")
-start_scene_path = "uid://4varvacq8ogh"
+start_scene_path = "uid://ebco6xulyb2w"
 game_scene_path = "uid://4varvacq8ogh"
 
 [node name="BackgroundTextureRect" type="TextureRect" parent="." unique_id=360926373]

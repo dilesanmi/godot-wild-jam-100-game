@@ -1,5 +1,15 @@
 [gd_scene format=3 uid="uid://c523dkm8lvf7o"]
 
 [ext_resource type="PackedScene" uid="uid://4varvacq8ogh" path="res://scenes/castle_town.tscn" id="1_hre7t"]
+[ext_resource type="PackedScene" uid="uid://bh613lxv016fs" path="res://scenes/npcs/npc_dark_blue_white.tscn" id="2_h2jgn"]
+[ext_resource type="PackedScene" uid="uid://g4otqxpwlssp" path="res://scenes/npcs/npc_green_white.tscn" id="3_ukocd"]
 
 [node name="CastleTown" unique_id=1132561120 instance=ExtResource("1_hre7t")]
+
+[node name="NPC" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="0" unique_id=161855869 instance=ExtResource("2_h2jgn")]
+position = Vector2(445, 1735)
+timeline_id = "peaceful_dystopia"
+
+[node name="NPC2" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="1" unique_id=1742991522 instance=ExtResource("3_ukocd")]
+position = Vector2(775, 1740)
+timeline_id = "unpeaceful_dystopia"

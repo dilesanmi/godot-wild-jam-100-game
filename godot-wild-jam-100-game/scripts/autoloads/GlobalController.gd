@@ -2,6 +2,8 @@ extends Node
 
 signal popularity_changed(value: int)
 
+var first_time_word_learnt:=true;
+
 var level_index: int
 var popularity_points: int
 var available_words: PackedStringArray = PackedStringArray()
@@ -27,6 +29,9 @@ func get_new_word(word: String) -> void:
 	if not available_words.has(word):
 		available_words.append(word)
 		Dialogic.start("new_single_word_get")
+		if(first_time_word_learnt):
+			Dialogic.start("first_time_word")
+			first_time_word_learnt=false
 
 
 func register_word_list(words: PackedStringArray) -> void:

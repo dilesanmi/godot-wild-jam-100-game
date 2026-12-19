@@ -40,6 +40,7 @@ directories/dtl_directory={
 "bad_score": "res://dialogic/timelines/bad_score.dtl",
 "castle_barrier": "res://dialogic/timelines/castle_barrier.dtl",
 "ending": "res://dialogic/timelines/ending.dtl",
+"first_time_word": "res://dialogic/timelines/first_time_word.dtl",
 "high_score": "res://dialogic/timelines/high_score.dtl",
 "level_end": "res://dialogic/timelines/level_end.dtl",
 "low_score": "res://dialogic/timelines/low_score.dtl",
@@ -51,7 +52,10 @@ directories/dtl_directory={
 "single_new_word_get": "res://dialogic/timelines/single_new_word_get.dtl",
 "test_timeline": "res://dialogic/timelines/test_timeline.dtl",
 "timeline": "res://dialogic/timelines/timeline.dtl",
+"tutorial_podium": "res://dialogic/timelines/tutorial/tutorial_podium.dtl",
+"tutorial_walk": "res://dialogic/timelines/tutorial/tutorial_walk.dtl",
 "unpeaceful_dystopia": "res://dialogic/timelines/npc_dialogue/unpeaceful_dystopia.dtl",
+"word_change": "res://dialogic/timelines/npc_dialogue/word_change.dtl",
 "world_barrier": "res://dialogic/timelines/world_barrier.dtl"
 }
 layout/style_directory={

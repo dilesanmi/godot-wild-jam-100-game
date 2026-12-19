@@ -31,6 +31,7 @@ func _ready() -> void:
 
 func _on_dialogue_started()-> void:
 	can_move=false
+	play_animation("idle",last_direction)
 	
 func _on_dialogue_ended()-> void:
 	can_move=true

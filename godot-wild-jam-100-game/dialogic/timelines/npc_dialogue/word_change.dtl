@@ -1,0 +1,5 @@
+It's been 7 years since the king has ruled over this nation. And if thoust can be honest, what of value has he brought?
+We've need someone to step up and my radical shifts for a while now. All this king has done is make things worse!
+If you ask me, I believe the thing that this country needs most is [color=blue]change,[/color]
+I wish someone would make it happen...
+do GlobalController.get_new_word("change")
