@@ -120,6 +120,7 @@ func _on_credits_button_pressed() -> void:
 	_open_sub_menu(credits_packed_scene)
 
 func _on_exit_button_pressed() -> void:
+	print("exit")
 	try_exit_game()
 
 func _on_exit_confirmation_confirmed():

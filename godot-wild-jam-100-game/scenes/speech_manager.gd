@@ -31,10 +31,13 @@ func _process(delta: float) -> void:
 
 func load_level() -> void:
 	current_level= levels[GlobalController.level_index]
-	GlobalController.play_speech_tutorial.call_deferred()
+	GlobalController.play_speech_tutorial()
 
 
 func load_sentence() -> void:
+	if(GlobalController.popularity_points<=0):
+		SceneLoader.load_scene("uid://dtut8kchy4f6w")
+		
 	if sentence_index>current_level.sentences.size()-1:
 		print("ALL SENTENCES ARE DONESIES")
 		_on_level_ended()
@@ -42,16 +45,13 @@ func load_sentence() -> void:
 		print("SENTENCE LOADED")
 		gap_paragraph.text=current_level.sentences[sentence_index].sentence_text
 
+
 func _on_level_ended():
 	#Show the popularity you have then end level
 	GlobalController.level_index+=1
 	
-	if(GlobalController.popularity_points<=0):
-		SceneLoader.load_scene("uid://dtut8kchy4f6w")
-	
 	results_screen.show_results(starting_popularity)
-	
-	
+
 
 func _on_declare_button_pressed():
 	speech_declared.emit()
@@ -70,7 +70,7 @@ func _on_declare_button_pressed():
 	elif(percentage>50):
 		timeline="high_score"
 	elif(percentage>=0):
-		GlobalController.popularity_points-=20 #Temp spaghetti code balance modifier
+		GlobalController.popularity_points-=30 #Temp spaghetti code balance modifier
 		timeline="low_score"
 	else:
 		timeline="bad_score"
@@ -80,6 +80,9 @@ func _on_declare_button_pressed():
 
 
 func _on_dialogue_finished():
+	GlobalController.play_speech_tutorial()
+	GlobalController.play_popularity_tutorial()
+	
 	GlobalController.popularity_changed.emit(GlobalController.popularity_points)
 	sentence_started.emit(false)
 	load_sentence()

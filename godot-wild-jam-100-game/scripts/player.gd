@@ -21,12 +21,8 @@ var is_attacking: bool
 var hitbox_offset: Vector2
 
 func _ready() -> void:
-
 	Dialogic.timeline_started.connect(_on_dialogue_started)
 	Dialogic.timeline_ended.connect(_on_dialogue_ended)
-	
-	
-
 
 
 func _on_dialogue_started()-> void:
@@ -53,7 +49,7 @@ func _physics_process(delta: float) -> void:
 	process_movement()
 	process_animation()
 	move_and_slide()
-	
+
 
 #Movement and animation
 func process_movement() -> void:
@@ -64,7 +60,7 @@ func process_movement() -> void:
 		last_direction=direction
 	else:
 		velocity=Vector2.ZERO
-			
+
 
 func process_animation()-> void:
 	if is_attacking:
@@ -76,8 +72,6 @@ func process_animation()-> void:
 
 
 func play_animation(prefix:String, direction:Vector2)-> void:
-	
-	
 	if direction.x!=0:
 		sprite.flip_h=direction.x<0
 		sprite.play(prefix+"_right")

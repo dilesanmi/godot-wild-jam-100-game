@@ -60,6 +60,7 @@ mouse_filter = 2
 stream = ExtResource("5_q41bp")
 
 [node name="LivePeasantReaction" type="Panel" parent="." unique_id=1357641962]
+visible = false
 offset_left = 1042.0
 offset_top = 294.0
 offset_right = 1260.0

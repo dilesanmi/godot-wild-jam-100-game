@@ -1,12 +1,29 @@
 [gd_scene format=3 uid="uid://ctmk3mimxlpdl"]
 
 [ext_resource type="Script" uid="uid://nijyikh7d43v" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="PackedScene" uid="uid://bv8uxxrobfleq" path="res://scenes/ui/audio_options_menu.tscn" id="2_tbmy8"]
 [ext_resource type="Script" uid="uid://bkwlopi4qn32o" path="res://addons/maaacks_menus_template/base/nodes/labels/config_name_label.gd" id="2_wu84c"]
 [ext_resource type="Script" uid="uid://1nf36h0gms3q" path="res://addons/maaacks_menus_template/base/nodes/utilities/capture_focus.gd" id="3_8ln24"]
+[ext_resource type="Script" uid="uid://drsixaoyafr57" path="res://scripts/ui/StyleTexture.gd" id="3_jk1qb"]
 [ext_resource type="Theme" uid="uid://b46ldvo8ondqm" path="res://style/button_theme.tres" id="4_oa1go"]
 [ext_resource type="PackedScene" uid="uid://cwt4p3bufkke5" path="res://addons/maaacks_menus_template/base/nodes/windows/confirmation_popup_window_panel.tscn" id="4_rtw2f"]
 [ext_resource type="PackedScene" uid="uid://bkcsjsk2ciff" path="res://addons/maaacks_music_controller/base/scenes/music_players/background_music_player.tscn" id="5_rtw2f"]
 [ext_resource type="AudioStream" uid="uid://di72o74ulbp64" path="res://assets/audio/TitleMenu.mp3" id="6_oa1go"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u37d6"]
+bg_color = Color(0.70980394, 0.6431373, 0.54901963, 1)
+border_width_left = 12
+border_width_right = 12
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="Texture2D" id="Texture2D_pd3w4"]
+resource_local_to_scene = false
+resource_name = ""
+script = ExtResource("3_jk1qb")
+stylebox = SubResource("StyleBoxFlat_u37d6")
+metadata/_custom_type_script = "uid://drsixaoyafr57"
+
+[sub_resource type="ImageTexture" id="ImageTexture_flume"]
 
 [node name="main_menu" type="Control" unique_id=147405150]
 layout_mode = 3
@@ -18,6 +35,17 @@ grow_vertical = 2
 script = ExtResource("1_l6cm7")
 start_scene_path = "uid://ebco6xulyb2w"
 game_scene_path = "uid://4varvacq8ogh"
+options_packed_scene = ExtResource("2_tbmy8")
+confirm_exit = false
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1903954161]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("Texture2D_pd3w4")
 
 [node name="BackgroundTextureRect" type="TextureRect" parent="." unique_id=360926373]
 layout_mode = 1
@@ -26,6 +54,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = SubResource("ImageTexture_flume")
 expand_mode = 1
 stretch_mode = 5
 
@@ -51,13 +80,15 @@ mouse_filter = 2
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
-offset_bottom = 67.0
+offset_right = -570.0
+offset_bottom = 187.0
 grow_horizontal = 2
 theme = ExtResource("4_oa1go")
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_constants/shadow_outline_size = 20
 theme_override_font_sizes/font_size = 72
-text = "OVERTHROW THY KING"
+text = "OVERTHROW 
+THY KING"
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("2_wu84c")
@@ -102,10 +133,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -141.0
-offset_top = -189.0
-offset_right = 137.0
-offset_bottom = 121.0
+offset_left = 245.0
+offset_top = -121.0
+offset_right = 523.0
+offset_bottom = 189.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 4
@@ -123,7 +154,7 @@ theme = ExtResource("4_oa1go")
 theme_override_font_sizes/font_size = 36
 text = "Play"
 
-[node name="OptionsButton" type="Button" parent="BackgroundTextureRect/MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" unique_id=824280490]
+[node name="SettingsButton" type="Button" parent="BackgroundTextureRect/MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" unique_id=824280490]
 unique_name_in_owner = true
 custom_maximum_size = Vector2(-1, 80)
 layout_mode = 2
@@ -134,13 +165,14 @@ text = "Options"
 
 [node name="CreditsButton" type="Button" parent="BackgroundTextureRect/MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" unique_id=947119492]
 unique_name_in_owner = true
+visible = false
 layout_mode = 2
 size_flags_vertical = 19
 theme = ExtResource("4_oa1go")
 theme_override_font_sizes/font_size = 36
 text = "Credits"
 
-[node name="ExitButton" type="Button" parent="BackgroundTextureRect/MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" unique_id=409142136]
+[node name="EndButton" type="Button" parent="BackgroundTextureRect/MenuContainer/MenuButtonsMargin/MenuButtonsContainer/MenuButtonsBoxContainer" unique_id=409142136]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 19

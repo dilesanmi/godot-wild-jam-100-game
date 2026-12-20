@@ -1,8 +1,13 @@
 [gd_scene format=3 uid="uid://bsxh6v7j0257h"]
 
 [ext_resource type="PackedScene" uid="uid://d7te75il06t7" path="res://addons/maaacks_menus_template/base/nodes/menus/options_menu/option_control/option_control.tscn" id="1_8rnmo"]
+[ext_resource type="FontFile" uid="uid://hqnyuiigfcyf" path="res://assets/fonts/Faustina-Bold.ttf" id="2_0uu4k"]
 
 [node name="OptionControl" unique_id=1563851297 instance=ExtResource("1_8rnmo")]
+
+[node name="OptionLabel" parent="." index="0" unique_id=1854788461]
+theme_override_fonts/font = ExtResource("2_0uu4k")
+theme_override_font_sizes/font_size = 24
 
 [node name="CheckButton" type="CheckButton" parent="." index="1" unique_id=1452268147]
 layout_mode = 2

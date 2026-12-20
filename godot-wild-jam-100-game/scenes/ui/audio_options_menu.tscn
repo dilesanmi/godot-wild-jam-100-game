@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bv8uxxrobfleq"]
+
+[ext_resource type="PackedScene" uid="uid://c8vnncjwqcpab" path="res://addons/maaacks_menus_template/base/nodes/menus/options_menu/audio/audio_options_menu.tscn" id="1_ro573"]
+[ext_resource type="PackedScene" uid="uid://dxj1gsxtlp6v0" path="res://addons/maaacks_menus_template/examples/scenes/menus/options_menu/audio/audio_input_option_control.tscn" id="3_orobk"]
+
+[node name="Audio" unique_id=651805888 instance=ExtResource("1_ro573")]
+offset_top = -23.0
+
+[node name="Panel" type="Panel" parent="." index="0" unique_id=1759834594]
+layout_mode = 2
+
+[node name="AudioInputOptionControl" parent="VBoxContainer" parent_id_path=PackedInt32Array(1265848630) index="2" unique_id=774781052 instance=ExtResource("3_orobk")]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="." index="2" unique_id=198809889]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+text = "   x   "

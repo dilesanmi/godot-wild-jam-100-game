@@ -1,5 +1,10 @@
 [gd_scene format=3 uid="uid://bqthxniif00c8"]
 
 [ext_resource type="PackedScene" uid="uid://4varvacq8ogh" path="res://scenes/castle_town.tscn" id="1_cogom"]
+[ext_resource type="PackedScene" uid="uid://cpllkwdf566b5" path="res://scenes/npcs/npc_grey_black.tscn" id="2_6nhtx"]
 
 [node name="CastleTown" unique_id=1132561120 instance=ExtResource("1_cogom")]
+
+[node name="NPC" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="0" unique_id=161855869 instance=ExtResource("2_6nhtx")]
+position = Vector2(392, 883)
+timeline_id = "word_destroy"
