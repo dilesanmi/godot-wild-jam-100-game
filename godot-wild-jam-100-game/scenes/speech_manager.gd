@@ -23,6 +23,7 @@ func _ready() -> void:
 	load_sentence()
 
 
+
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
@@ -30,7 +31,7 @@ func _process(delta: float) -> void:
 
 func load_level() -> void:
 	current_level= levels[GlobalController.level_index]
-	
+	GlobalController.play_speech_tutorial.call_deferred()
 
 
 func load_sentence() -> void:
@@ -44,6 +45,10 @@ func load_sentence() -> void:
 func _on_level_ended():
 	#Show the popularity you have then end level
 	GlobalController.level_index+=1
+	
+	if(GlobalController.popularity_points<=0):
+		SceneLoader.load_scene("uid://dtut8kchy4f6w")
+	
 	results_screen.show_results(starting_popularity)
 	
 	
@@ -65,6 +70,7 @@ func _on_declare_button_pressed():
 	elif(percentage>50):
 		timeline="high_score"
 	elif(percentage>=0):
+		GlobalController.popularity_points-=20 #Temp spaghetti code balance modifier
 		timeline="low_score"
 	else:
 		timeline="bad_score"

@@ -1,12 +1,24 @@
 extends CharacterBody2D
+@onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 
-
+@export var direction:= Vector2.DOWN
 @export var timeline_id: String
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
 
 var interactable:=false
+
+func _ready() -> void:
+	var prefix="idle"
+	if direction.x!=0:
+		sprite.flip_h=direction.x<0
+		sprite.play(prefix+"_right")
+	elif direction.y<0:
+		sprite.play(prefix+"_up")
+	else:
+		sprite.play(prefix+"_down")
+	
 
 func _process(_delta: float) -> void:
 	if(interactable && Input.is_action_just_pressed("interact") && Dialogic.current_timeline == null):

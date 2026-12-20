@@ -1,0 +1,5 @@
+"typical noble": Oh good morrow, how doth thou far-
+"typical noble": Oh, hold on a moment. You're just a filthy commoner...
+"typical noble": You may have almost tricked me with that speech delivery of yours but you're all the same.
+"typical noble": None of you are worthy our [color=Dodgerblue]respect.[/color] [pause=0.3] Now now, make haste at once. Leave my sight.
+do GlobalController.get_new_word("respect")

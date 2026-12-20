@@ -32,6 +32,7 @@ position = Vector2(2126, -135)
 
 [node name="NPC" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="1" unique_id=161855869 instance=ExtResource("3_wcbv0")]
 position = Vector2(264, 692)
+timeline_id = "word_change"
 
 [node name="Tutorial" type="Node2D" parent="." index="6" unique_id=1845006044]
 script = ExtResource("3_cj7qs")

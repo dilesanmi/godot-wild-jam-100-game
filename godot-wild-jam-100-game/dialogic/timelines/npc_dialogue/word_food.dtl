@@ -1,0 +1,3 @@
+"hungry man": I've made home in this humble alleyway. It's not much but I like it.
+"hungry man": Sometimes they'll dump trash from the castle here! When I have no money for [color=Dodgerblue]food[/color], what else can i really do?
+do GlobalController.get_new_word("food")

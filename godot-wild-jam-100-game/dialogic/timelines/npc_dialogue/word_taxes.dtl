@@ -1,0 +1,5 @@
+"typical noble": The king thinks he's benefitting us nobles by putting any and all resources into us, rather than the lower class.
+"typical noble": Is he oblivious to the fact that commoners like you make up a large portion of my business?? If they can't afford anything, my business is ruined!
+"typical noble": A proper system relies on the wellbeing of all citizens! Peasants need more money!
+"typical noble": Or... [pause=0.3] Yknow... [pause=0.3] Could he at least lower my [color=Dodgerblue]taxes?[/color]
+do GlobalController.get_new_word("taxes")

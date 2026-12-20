@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dtut8kchy4f6w"]
+
+[ext_resource type="PackedScene" uid="uid://bah3k6tqey1cy" path="res://scenes/ending.tscn" id="1_sf880"]
+[ext_resource type="Script" uid="uid://b4mntp12prl5k" path="res://scenes/failure.gd" id="2_i57f3"]
+
+[node name="Failure" unique_id=1930105641 instance=ExtResource("1_sf880")]
+script = ExtResource("2_i57f3")
+timelineId = "failure"

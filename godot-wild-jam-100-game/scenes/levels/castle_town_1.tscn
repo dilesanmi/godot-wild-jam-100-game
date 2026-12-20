@@ -3,6 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://4varvacq8ogh" path="res://scenes/castle_town.tscn" id="1_hre7t"]
 [ext_resource type="PackedScene" uid="uid://bh613lxv016fs" path="res://scenes/npcs/npc_dark_blue_white.tscn" id="2_h2jgn"]
 [ext_resource type="PackedScene" uid="uid://g4otqxpwlssp" path="res://scenes/npcs/npc_green_white.tscn" id="3_ukocd"]
+[ext_resource type="PackedScene" uid="uid://cly7uy52011do" path="res://scenes/npcs/npc_dark_grey_white.tscn" id="4_ukocd"]
+[ext_resource type="PackedScene" uid="uid://cpllkwdf566b5" path="res://scenes/npcs/npc_grey_black.tscn" id="5_wg2va"]
 
 [node name="CastleTown" unique_id=1132561120 instance=ExtResource("1_hre7t")]
 
@@ -13,3 +15,16 @@ timeline_id = "peaceful_dystopia"
 [node name="NPC2" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="1" unique_id=1742991522 instance=ExtResource("3_ukocd")]
 position = Vector2(775, 1740)
 timeline_id = "unpeaceful_dystopia"
+
+[node name="NPC3" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="2" unique_id=1783793997 instance=ExtResource("4_ukocd")]
+position = Vector2(139, 804)
+direction = Vector2(1, 0)
+timeline_id = "word_respect"
+
+[node name="NPC4" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="3" unique_id=1912626114 instance=ExtResource("3_ukocd")]
+position = Vector2(-962, 487)
+timeline_id = "word_taxes"
+
+[node name="NPC5" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="4" unique_id=612152659 instance=ExtResource("5_wg2va")]
+position = Vector2(2110, -147)
+timeline_id = "word_food"
