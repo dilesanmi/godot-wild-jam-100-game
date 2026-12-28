@@ -1,30 +1,36 @@
 [gd_scene format=3 uid="uid://c523dkm8lvf7o"]
 
 [ext_resource type="PackedScene" uid="uid://4varvacq8ogh" path="res://scenes/castle_town.tscn" id="1_hre7t"]
-[ext_resource type="PackedScene" uid="uid://bh613lxv016fs" path="res://scenes/npcs/npc_dark_blue_white.tscn" id="2_h2jgn"]
-[ext_resource type="PackedScene" uid="uid://g4otqxpwlssp" path="res://scenes/npcs/npc_green_white.tscn" id="3_ukocd"]
-[ext_resource type="PackedScene" uid="uid://cly7uy52011do" path="res://scenes/npcs/npc_dark_grey_white.tscn" id="4_ukocd"]
-[ext_resource type="PackedScene" uid="uid://cpllkwdf566b5" path="res://scenes/npcs/npc_grey_black.tscn" id="5_wg2va"]
+[ext_resource type="PackedScene" uid="uid://wd2edgdnfbuy" path="res://scenes/npc.tscn" id="6_ya374"]
+[ext_resource type="SpriteFrames" uid="uid://bj0hbxys1qe4m" path="res://resources/spriteframes/npc_darkgrey_white.tres" id="7_adry3"]
+[ext_resource type="SpriteFrames" uid="uid://bhcfimc2ctbn1" path="res://resources/spriteframes/npc_grey_black.tres" id="8_yb30e"]
+[ext_resource type="SpriteFrames" uid="uid://cydkmdva4612" path="res://resources/spriteframes/npc_darkblue_white.tres" id="9_nagwy"]
+[ext_resource type="SpriteFrames" uid="uid://dpgruxamm7fkj" path="res://resources/spriteframes/npc_green_white.tres" id="10_nagwy"]
 
 [node name="CastleTown" unique_id=1132561120 instance=ExtResource("1_hre7t")]
 
-[node name="NPC" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="0" unique_id=161855869 instance=ExtResource("2_h2jgn")]
+[node name="NPC1" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="0" unique_id=1279870500 instance=ExtResource("6_ya374")]
 position = Vector2(445, 1735)
+sprite_frames = ExtResource("9_nagwy")
 timeline_id = "peaceful_dystopia"
 
-[node name="NPC2" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="1" unique_id=1742991522 instance=ExtResource("3_ukocd")]
-position = Vector2(775, 1740)
+[node name="NPC2" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="1" unique_id=341299768 instance=ExtResource("6_ya374")]
+position = Vector2(770, 1737)
+sprite_frames = ExtResource("10_nagwy")
 timeline_id = "unpeaceful_dystopia"
 
-[node name="NPC3" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="2" unique_id=1783793997 instance=ExtResource("4_ukocd")]
-position = Vector2(139, 804)
+[node name="NPC3" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="2" unique_id=299420294 instance=ExtResource("6_ya374")]
+position = Vector2(138, 804)
+sprite_frames = ExtResource("7_adry3")
 direction = Vector2(1, 0)
 timeline_id = "word_respect"
 
-[node name="NPC4" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="3" unique_id=1912626114 instance=ExtResource("3_ukocd")]
-position = Vector2(-962, 487)
+[node name="NPC4" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="3" unique_id=1460528095 instance=ExtResource("6_ya374")]
+position = Vector2(-964, 489)
+sprite_frames = ExtResource("10_nagwy")
 timeline_id = "word_taxes"
 
-[node name="NPC5" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="4" unique_id=612152659 instance=ExtResource("5_wg2va")]
-position = Vector2(2110, -147)
+[node name="NPC5" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="4" unique_id=801778136 instance=ExtResource("6_ya374")]
+position = Vector2(2105, -138)
+sprite_frames = ExtResource("8_yb30e")
 timeline_id = "word_food"

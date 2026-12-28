@@ -11,7 +11,7 @@
 [ext_resource type="AudioStream" uid="uid://di72o74ulbp64" path="res://assets/audio/TitleMenu.mp3" id="6_oa1go"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u37d6"]
-bg_color = Color(0.70980394, 0.6431373, 0.54901963, 1)
+bg_color = Color(0.63529414, 0.46666667, 0.42745098, 1)
 border_width_left = 12
 border_width_right = 12
 border_color = Color(0, 0, 0, 1)
@@ -70,25 +70,26 @@ grow_vertical = 2
 [node name="TitleMargin" type="MarginContainer" parent="BackgroundTextureRect/MenuContainer" unique_id=391560958]
 layout_mode = 2
 offset_transform_enabled = true
-theme_override_constants/margin_top = 120
 
 [node name="TitleContainer" type="Control" parent="BackgroundTextureRect/MenuContainer/TitleMargin" unique_id=1660432309]
 layout_mode = 2
+size_flags_horizontal = 4
 mouse_filter = 2
 
 [node name="TitleLabel" type="Label" parent="BackgroundTextureRect/MenuContainer/TitleMargin/TitleContainer" unique_id=1345615673]
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
-offset_right = -570.0
-offset_bottom = 187.0
+offset_left = -411.0
+offset_top = 87.0
+offset_right = 384.0
+offset_bottom = 212.0
 grow_horizontal = 2
 theme = ExtResource("4_oa1go")
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_constants/shadow_outline_size = 20
 theme_override_font_sizes/font_size = 72
-text = "OVERTHROW 
-THY KING"
+text = "OVERTHROW  THY KING"
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("2_wu84c")
@@ -133,10 +134,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 245.0
-offset_top = -121.0
-offset_right = 523.0
-offset_bottom = 189.0
+offset_left = -160.0
+offset_top = -94.0
+offset_right = 118.0
+offset_bottom = 216.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 4

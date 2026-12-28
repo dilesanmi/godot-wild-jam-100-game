@@ -32,14 +32,19 @@ scene = ExtResource("5_cnr48")
 script = ExtResource("2_suicq")
 scene = ExtResource("6_vrc0q")
 overrides = {
+"box_color_custom": "Color(0.15233025, 0.115972474, 0.115972474, 1)",
 "box_color_use_global": "false",
 "box_margin_bottom": "10.0",
 "box_size": "Vector2(700, 175)",
+"name_label_box_modulate": "Color(0.16862746, 0.12941177, 0.12941177, 1)",
+"name_label_box_use_global_color": "false",
 "normal_font": "\"res://assets/fonts/Faustina-Bold.ttf\"",
 "text_size": "24.0",
 "text_use_global_color": "false",
 "text_use_global_font": "false",
-"text_use_global_size": "false"
+"text_use_global_size": "false",
+"typing_sounds_end_sound": "\"res://assets/audio/SFX/confirm.mp3\"",
+"typing_sounds_sounds_folder": "\"res://addons/dialogic/Example Assets/sound-effects\""
 }
 
 [sub_resource type="Resource" id="Resource_8ro52"]

@@ -3,7 +3,11 @@
 [ext_resource type="Script" uid="uid://drsixaoyafr57" path="res://scripts/ui/StyleTexture.gd" id="1_b5cnf"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i4vfd"]
-bg_color = Color(0.6564978, 0.40143716, 0.34901926, 1)
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
 
 [resource]
 resource_local_to_scene = false

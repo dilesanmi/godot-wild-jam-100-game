@@ -7,7 +7,7 @@
 
 [node name="OptionLabel" parent="." index="0" unique_id=1854788461]
 theme_override_fonts/font = ExtResource("2_0uu4k")
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 32
 
 [node name="CheckButton" type="CheckButton" parent="." index="1" unique_id=1452268147]
 layout_mode = 2

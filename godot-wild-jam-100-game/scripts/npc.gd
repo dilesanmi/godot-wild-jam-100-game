@@ -1,5 +1,6 @@
 extends CharacterBody2D
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
+@export var sprite_frames: SpriteFrames
 
 @export var direction:= Vector2.DOWN
 @export var timeline_id: String
@@ -7,9 +8,16 @@ extends CharacterBody2D
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
 
+
+
 var interactable:=false
 
 func _ready() -> void:
+	
+	if sprite_frames:
+		print("CHANGE")
+		sprite.sprite_frames=sprite_frames
+	
 	var prefix="idle"
 	if direction.x!=0:
 		sprite.flip_h=direction.x<0

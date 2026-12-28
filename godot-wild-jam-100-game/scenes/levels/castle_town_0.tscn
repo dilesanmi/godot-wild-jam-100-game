@@ -2,7 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://4varvacq8ogh" path="res://scenes/castle_town.tscn" id="1_275x6"]
 [ext_resource type="Script" uid="uid://dvjty2qcqmilr" path="res://scripts/tutorial.gd" id="3_cj7qs"]
-[ext_resource type="PackedScene" uid="uid://cly7uy52011do" path="res://scenes/npcs/npc_dark_grey_white.tscn" id="3_wcbv0"]
+[ext_resource type="PackedScene" uid="uid://wd2edgdnfbuy" path="res://scenes/npc.tscn" id="3_tgtp3"]
+[ext_resource type="SpriteFrames" uid="uid://bj0hbxys1qe4m" path="res://resources/spriteframes/npc_darkgrey_white.tres" id="4_8o6tv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wcbv0"]
 size = Vector2(1030, 728)
@@ -26,8 +27,9 @@ position = Vector2(0, 3)
 position = Vector2(290, 2225)
 shape = SubResource("RectangleShape2D_wcbv0")
 
-[node name="NPC" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="0" unique_id=161855869 instance=ExtResource("3_wcbv0")]
-position = Vector2(264, 692)
+[node name="NPC1" parent="NPCS" parent_id_path=PackedInt32Array(826661461) index="0" unique_id=797118014 instance=ExtResource("3_tgtp3")]
+position = Vector2(259, 693)
+sprite_frames = ExtResource("4_8o6tv")
 timeline_id = "word_change"
 
 [node name="Tutorial" type="Node2D" parent="." index="6" unique_id=1845006044]

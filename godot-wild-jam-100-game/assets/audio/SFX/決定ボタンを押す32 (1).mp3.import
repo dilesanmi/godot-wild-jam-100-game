@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dlwjbtearvhp5"
+path="res://.godot/imported/決定ボタンを押す32 (1).mp3-e1e05279ea7683b470ea06c72e1defc1.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/SFX/決定ボタンを押す32 (1).mp3"
+dest_files=["res://.godot/imported/決定ボタンを押す32 (1).mp3-e1e05279ea7683b470ea06c72e1defc1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

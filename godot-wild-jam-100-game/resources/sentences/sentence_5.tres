@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="GapSentence" format=3 uid="uid://cj23xh40qfeie"]
 
-[ext_resource type="Script" uid="uid://dnj21ydlp5bs2" path="res://scripts/resources/BlankSentence.gd" id="1_ijua2"]
+[ext_resource type="Script" uid="uid://dnj21ydlp5bs2" path="res://resources/BlankSentence.gd" id="1_ijua2"]
 
 [resource]
 script = ExtResource("1_ijua2")

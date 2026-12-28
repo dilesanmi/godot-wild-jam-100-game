@@ -24,6 +24,7 @@ func _ready() -> void:
 	register_word("poor")
 	register_word("silly")
 
+
 func play_speech_tutorial():
 	if(speech_tutorial_played):
 		return
@@ -34,7 +35,8 @@ func play_speech_tutorial():
 		return
 	Dialogic.start("tutorial_speech")
 	speech_tutorial_played=true
-	
+
+
 func play_popularity_tutorial():
 	if(popularity_tutorial_played):
 		return

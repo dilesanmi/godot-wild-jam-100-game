@@ -9,6 +9,7 @@ extends MainMenu
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	GlobalController.level_index=0
+	GlobalController.popularity_points=50
 	start_button.pressed.connect(_on_start_button_pressed)
 	settings_button.pressed.connect(_on_settings_button_pressed)
 	end_button.pressed.connect(_on_end_button_pressed)

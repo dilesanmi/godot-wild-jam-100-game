@@ -44,6 +44,9 @@ func _get_clue_drag_data(_at_position:Vector2, text: String) -> Variant:
 	
 	var preview := ENTRY_SCENE.instantiate()
 	preview.text = text
+	
+	#preview.position = Vector2(-preview.size.x / 2, -preview.size.y / 2)
+
 	set_drag_preview(preview)
 	
 	return data
